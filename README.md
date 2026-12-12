@@ -1,35 +1,19 @@
-# Autodesk MAX Importer (.max)
+# MAX Scene Recovery for Blender
 
+Development fork of [Autodesk MAX Importer](https://github.com/nrgsille76/io_scene_max), focused on recovering archived 3ds Max scenes without a running 3ds Max installation.
 
----  
+The extension reads supported geometry, transforms, materials, UVs, scene objects and modifier data directly from MAX files. Unsupported operations are retained as recovery metadata where possible. Imports are not guaranteed to reproduce every modifier or animation rig exactly.
 
+## Local layout
 
-**Category**  
-&nbsp;&nbsp; Import-Export  
+- `source/`: current Blender extension source (tested recovery v45, Blender 4.2+ manifest).
+- `releases/`: locally archived installer ZIPs; not tracked in Git.
+- `private-work/`: private scene tests, research artifacts and earlier working snapshots; not tracked in Git.
 
-**Menu**  
-&nbsp;&nbsp; `File --> Import/Export --> Autodesk MAX (.max)`  
+Install the recovery extension ZIP from Blender's Preferences > Get Extensions > Install from Disk. The import command appears under File > Import. The extension identifier remains `io_scene_max_recovery`.
 
-**Version**  
-&nbsp;&nbsp; 1.9.4  
+## Credits
 
-**Authors**  
-&nbsp;&nbsp; Sebastian Schrand, Jens M. Plonka, Philippe Lagadec,  
+Based on the original importer by Sebastian Schrand, Jens M. Plonka and Philippe Lagadec, maintained upstream by Sebastian Sille (NRGSille). Its parser draws on FreeCAD Importer3D and olefile. The upstream license and copyright notices are retained.
 
-**Maintainer**  
-&nbsp;&nbsp; Sebastian Sille (NRGSille)  
-
----  
-
-This add-on is used as [Blender](https://www.blender.org) extension and is hosted on the [Blender Extensions Platform](https://extensions.blender.org/add-ons/io-scene-max).  
-It was written and is maintained by [NRG Sille](https://github.com/nrgsille76) with code used from FreeCAD [Importer3D](https://github.com/jmplonka/Importer3D) and the [olefile](https://github.com/decalage2/olefile) parser. 
-Bug reports can be reported and will be tracked on the [Issue page](https://github.com/nrgsille76/io_scene_max/issues) on this website. 
-<br>
-
-
-Prompt from Blender directory to build a new version of the extension:
-* `blender -c extension build --source-dir=./io_scene_max/source`
-
----
-
-For more information about Blender extensions refer to the [documentation](https://extensions.blender.org/about).
+This fork is under development; material and modifier support continues to be improved. No proprietary Autodesk binaries, SDKs, private MAX scenes or reverse-engineering dumps are included in the tracked source.

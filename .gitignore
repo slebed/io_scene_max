@@ -22,3 +22,13 @@ __pypackages__/
 
 # Locally built extensions.
 .zip
+
+## Local recovery work and release artifacts
+/private-work/
+/releases/
+*.max
+*.blend
+*.blend1
+*.blend2
+*.zip
+*.log

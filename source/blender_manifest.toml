@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
-id = "io_scene_max"
-name = "Import Autodesk MAX (.max)"
-version = "1.9.4"
+id = "io_scene_max_recovery"
+name = "Import Autodesk MAX Recovery (.max)"
+version = "1.9.45"
 tagline = "Import 3DSMAX meshes & materials"
 maintainer = "NRG Sille <nrgsille@gmx.de>"
 type = "add-on"
@@ -16,11 +16,4 @@ copyright = [
 ]
 [permissions]
 files = "Import Autodesk MAX files"
-
-
-
-
-
-
-
 
