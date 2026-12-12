@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Translate Max's stored 32-bit smoothing groups to Blender face/edge shading."""
 import math
 

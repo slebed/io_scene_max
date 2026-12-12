@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Replay first Attach operations on an index-validated axial spline lathe."""
 import math
 import struct

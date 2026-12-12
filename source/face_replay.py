@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Static Edit Poly replay on two indexable Max primitive conversions."""
 import math
 import struct

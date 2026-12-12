@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Recover circle surface edits when a final Attach contains a matching rigid duplicate."""
 import math
 import struct

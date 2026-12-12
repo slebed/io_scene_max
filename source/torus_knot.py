@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Static Max 2014 Torus Knot (class ID 0x720), decoded from knot.dlo."""
 import math
 import struct

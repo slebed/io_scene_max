@@ -1,14 +1,14 @@
 schema_version = "1.0.0"
 id = "io_scene_max_recovery"
-name = "Import Autodesk MAX Recovery (.max)"
+name = "MAX Scene Recovery"
 version = "1.9.45"
-tagline = "Import 3DSMAX meshes & materials"
-maintainer = "NRG Sille <nrgsille@gmx.de>"
+tagline = "Recover archived 3ds Max scenes, geometry and materials"
+maintainer = "slebed (MAX Scene Recovery)"
 type = "add-on"
 tags = ["Import-Export", "Mesh", "Material"]
 blender_version_min = "4.2.0"
 license = ["SPDX:GPL-3.0-or-later"]
-website = "https://github.com/nrgsille76/io_scene_max"
+website = "https://github.com/slebed/io_scene_max"
 copyright = [
 	"2023-2024 Sebastian Schrand",
 	"2017-2022 Jens M. Plonka",

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Static reconstruction of Max LookAt rotation constraints.
 
 3ds Max 2014 SDK lookat_cnstrnt.cpp: source/target direction plus projected

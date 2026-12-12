@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Decode Max 2014 Unwrap UVW's saved mesh and texture-point records.
 
 Layout corroborated by SDK MeshTopoData::SaveTVVerts/SaveGeoVerts,

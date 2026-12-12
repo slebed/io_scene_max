@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Static UV mapping derived from Max 2014 MapMod::CompMatrix and
 UVWMapper::MapPoint/MainAxis/TileFlip (mesh.dll exports).
 Cylindrical seam reconstruction is approximate.

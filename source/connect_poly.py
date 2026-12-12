@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Partial Edit Poly replay for disjoint Connect strips on a cached triangle mesh."""
 import math
 import struct
